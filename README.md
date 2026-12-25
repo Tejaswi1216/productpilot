@@ -27,10 +27,6 @@ and prioritize development effectively.
 - PostgreSQL
 - Supabase
 
-## Development
-
-ProductPilot is being developed as a 50-day project,
-combining software engineering and product management.
 
 ## Status
 
